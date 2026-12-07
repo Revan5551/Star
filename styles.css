@@ -28,3 +28,16 @@
 .case-modal{border-top:4px solid #9a7841}
 @media(max-width:760px){.case-grid{grid-template-columns:1fr;gap:12px}.case-card{min-height:0}.case-card-body{padding:17px}.case-card h3{font-size:17px}.card-details{justify-content:space-between}}
 @media(min-width:761px) and (max-width:980px){.case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav-links{gap:18px}}
+
+
+/* Neutral photo placeholders: replace these blocks with approved case photographs later. */
+.case-photo-placeholder{width:116px;min-width:116px;align-self:stretch;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#e7eaed,#d6dbe0);border-right:1px solid #d9e1e7}
+.case-photo-placeholder:after,.modal-photo-placeholder:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.22),transparent 55%);pointer-events:none}
+.silhouette-head{position:absolute;width:43px;height:48px;left:50%;top:23px;transform:translateX(-50%);border-radius:48% 48% 45% 45%;background:#aeb5bc}
+.silhouette-shoulders{position:absolute;width:82px;height:53px;left:50%;bottom:17px;transform:translateX(-50%);border-radius:48% 48% 8px 8px;background:#aeb5bc}
+.modal-photo-placeholder{height:150px;width:132px;position:relative;overflow:hidden;display:flex;justify-content:center;align-items:center;background:linear-gradient(145deg,#e7eaed,#d6dbe0);border:1px solid #d5dce2;margin:0 0 18px}
+.modal-photo-placeholder .silhouette-head{top:22px;width:47px;height:53px}
+.modal-photo-placeholder .silhouette-shoulders{width:94px;height:58px;bottom:25px}
+.photo-pending-label{position:absolute;bottom:0;left:0;right:0;text-align:center;padding:4px 2px;background:rgba(78,91,103,.82);color:#fff;font-size:7px;letter-spacing:.08em;font-weight:700;z-index:1}
+.contact-details strong{font-variant-numeric:tabular-nums;letter-spacing:.08em}
+@media(max-width:760px){.case-photo-placeholder{width:94px;min-width:94px}.case-photo-placeholder .silhouette-head{width:37px;height:42px;top:21px}.case-photo-placeholder .silhouette-shoulders{width:70px;height:46px;bottom:14px}.case-card-body{min-width:0}.case-number{font-size:7px}.modal-photo-placeholder{height:135px;width:120px}}
