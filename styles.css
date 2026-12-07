@@ -41,3 +41,36 @@
 .photo-pending-label{position:absolute;bottom:0;left:0;right:0;text-align:center;padding:4px 2px;background:rgba(78,91,103,.82);color:#fff;font-size:7px;letter-spacing:.08em;font-weight:700;z-index:1}
 .contact-details strong{font-variant-numeric:tabular-nums;letter-spacing:.08em}
 @media(max-width:760px){.case-photo-placeholder{width:94px;min-width:94px}.case-photo-placeholder .silhouette-head{width:37px;height:42px;top:21px}.case-photo-placeholder .silhouette-shoulders{width:70px;height:46px;bottom:14px}.case-card-body{min-width:0}.case-number{font-size:7px}.modal-photo-placeholder{height:135px;width:120px}}
+
+
+/* Public records archive and ARG puzzle records. */
+.records-section{background:#f4f6f8;padding:64px 0 58px;border-top:1px solid #e1e6ea;border-bottom:1px solid #e1e6ea}
+.records-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:24px}
+.records-heading h2{font:30px 'Libre Baskerville',serif;color:var(--navy);margin:9px 0 8px}
+.archive-status{font-size:9px;letter-spacing:.1em;font-weight:700;color:#687b8b;white-space:nowrap;padding:9px 12px;border:1px solid #d5dee5;background:#fff}
+.archive-status .status-dot{margin-right:7px}
+.records-note{display:flex;gap:18px;align-items:center;padding:13px 16px;margin-bottom:12px;background:#fff;border:1px solid #dce3e8;border-left:3px solid #9a7841;color:#586b7a;font-size:11px}
+.records-note strong{font-size:9px;letter-spacing:.1em;color:#536879;white-space:nowrap}
+.records-table-wrap{overflow-x:auto;background:#fff;border:1px solid #dce3e8}
+.records-table{width:100%;border-collapse:collapse;min-width:620px;text-align:left}
+.records-table th{background:#eaf0f4;color:#607384;font-size:9px;letter-spacing:.1em;font-weight:700;padding:12px 16px;border-bottom:1px solid #d7e0e7}
+.records-table td{padding:13px 16px;border-bottom:1px solid #edf0f2;color:#435767;font-size:11px}
+.records-table tbody tr:last-child td{border-bottom:0}
+.records-table tbody tr:hover{background:#fafbfd}
+.records-table time{font-size:9px;letter-spacing:.04em;color:#71818e;white-space:nowrap;font-weight:700}
+.records-table code{font:11px ui-monospace,SFMono-Regular,Consolas,monospace;color:#344b60;background:#f1f4f6;padding:4px 6px;border:1px solid #e5eaee;white-space:nowrap}
+.record-status{font-size:8px;letter-spacing:.08em;font-weight:700;color:#637c70}
+.records-footnote{display:flex;align-items:center;gap:8px;color:#7a8995;font-size:10px;margin-top:13px}
+.classification-note{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 15px;margin:18px 0 22px;background:#f5f7f8;border:1px solid #e1e6e9}
+.classification-note>span{font-size:8px;letter-spacing:.12em;font-weight:700;color:#82909a}
+.classification-note p{font-size:10px;color:#71808b;margin:0}
+.classification-note strong{font-weight:600;color:#627687;letter-spacing:.03em}
+@media(max-width:760px){
+  .records-section{padding:44px 0}
+  .records-heading{display:block}
+  .records-heading h2{font-size:25px}
+  .archive-status{display:inline-block;margin-top:6px}
+  .records-note{align-items:flex-start;flex-direction:column;gap:5px}
+  .records-table td{padding:12px}
+  .classification-note{align-items:flex-start;flex-direction:column;gap:5px}
+}
