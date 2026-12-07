@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17375b">
+  <title>Missing Persons | National Missing Persons Information Center</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline">
+    <div class="wrap top-inner">
+      <span>NATIONAL MISSING PERSONS INFORMATION CENTER</span>
+      <span class="official"><span class="seal-dot">★</span> OFFICIAL PUBLIC INFORMATION WEBSITE</span>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#home" aria-label="National Missing Persons Information Center home">
+        <div class="seal" aria-hidden="true"><span>★</span><small>NM</small></div>
+        <div class="brand-copy">
+          <strong>NATIONAL</strong>
+          <span>MISSING PERSONS INFORMATION CENTER</span>
+          <small>PUBLIC CASE DATABASE</small>
+        </div>
+      </a>
+      <div class="header-contact">
+        <span class="muted-label">NATIONAL INFORMATION LINE</span>
+        <strong>1-800-555-0140</strong>
+        <small>For emergencies, call 911</small>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="wrap nav-inner">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false">☰ <span>Menu</span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#missing">Missing Persons</a>
+        <a href="#updates">Recent Updates</a>
+        <a href="#information">Information &amp; FAQs</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <span class="nav-tag">PUBLIC SERVICE</span>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> PUBLIC INFORMATION</div>
+          <h1>Missing<br><em>Persons</em></h1>
+          <p>The National Missing Persons Information Center provides a searchable public directory of missing-person cases reported by law-enforcement agencies across the country.</p>
+          <a class="button button-light" href="#missing">View missing persons <span>→</span></a>
+        </div>
+        <div class="hero-note">
+          <div class="note-icon">i</div>
+          <div>
+            <strong>Help us bring our neighbors home.</strong>
+            <p>If you have information about an active case, please contact the investigating agency. Even a small detail may be helpful.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="missing">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow dark">CASE DIRECTORY</div>
+            <h2>Missing persons</h2>
+            <p class="section-intro">Browse active cases reported by participating law-enforcement agencies nationwide.</p>
+          </div>
+          <div class="case-count"><strong id="caseCount">5</strong><span>ACTIVE CASES</span></div>
+        </div>
+
+        <div class="search-panel">
+          <label class="search-box">
+            <span class="sr-only">Search by name or case number</span>
+            <span class="search-icon">⌕</span>
+            <input id="searchInput" type="search" placeholder="Search by name or case number..." autocomplete="off">
+          </label>
+          <label class="filter-label">SORT BY
+            <select id="sortSelect">
+              <option value="newest">Most recently reported</option>
+              <option value="oldest">Oldest report</option>
+              <option value="name">Name (A–Z)</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="case-grid" id="caseGrid" aria-live="polite">
+          <article class="case-card featured" data-name="December Dess Holiday" data-number="NMPIC-25-1206" data-date="2025-12-06">
+            <div class="case-photo dess-photo" aria-label="Placeholder portrait for Dess Holiday">
+              <div class="photo-silhouette"><span></span></div>
+              <span class="photo-label">FILE PHOTOGRAPH</span>
+            </div>
+            <div class="case-card-body">
+              <div class="card-meta"><span class="status-dot"></span> ACTIVE CASE <span class="case-number">NMPIC-25-1206</span></div>
+              <h3>Dess “December” Holiday</h3>
+              <p class="case-description">Juvenile · Hometown, [State]</p>
+              <div class="card-details"><span>REPORTED</span><strong>December 6, 2025</strong></div>
+              <button class="text-button" data-open-case="dess">View case details <span>→</span></button>
+            </div>
+          </article>
+
+          <article class="case-card" data-name="Elena Marlowe" data-number="NMPIC-25-1102" data-date="2025-11-02">
+            <div class="case-photo generic-photo photo-one"><span class="generic-avatar">E</span><span class="photo-label">FILE PHOTOGRAPH</span></div>
+            <div class="case-card-body">
+              <div class="card-meta"><span class="status-dot"></span> ACTIVE CASE <span class="case-number">NMPIC-25-1102</span></div>
+              <h3>Elena Marlowe</h3>
+              <p class="case-description">Adult · Alder Creek, West County</p>
+              <div class="card-details"><span>REPORTED</span><strong>November 2, 2025</strong></div>
+              <button class="text-button" data-open-case="elena">View case details <span>→</span></button>
+            </div>
+          </article>
+
+          <article class="case-card" data-name="Martin Bell" data-number="NMPIC-25-0918" data-date="2025-09-18">
+            <div class="case-photo generic-photo photo-two"><span class="generic-avatar">M</span><span class="photo-label">FILE PHOTOGRAPH</span></div>
+            <div class="case-card-body">
+              <div class="card-meta"><span class="status-dot"></span> ACTIVE CASE <span class="case-number">NMPIC-25-0918</span></div>
+              <h3>Martin Bell</h3>
+              <p class="case-description">Adult · Bellweather, South County</p>
+              <div class="card-details"><span>REPORTED</span><strong>September 18, 2025</strong></div>
+              <button class="text-button" data-open-case="martin">View case details <span>→</span></button>
+            </div>
+          </article>
+
+          <article class="case-card" data-name="Ruth Calder" data-number="NMPIC-25-0821" data-date="2025-08-21">
+            <div class="case-photo generic-photo photo-three"><span class="generic-avatar">R</span><span class="photo-label">FILE PHOTOGRAPH</span></div>
+            <div class="case-card-body">
+              <div class="card-meta"><span class="status-dot"></span> ACTIVE CASE <span class="case-number">NMPIC-25-0821</span></div>
+              <h3>Ruth Calder</h3>
+              <p class="case-description">Adult · Cedar Falls, East County</p>
+              <div class="card-details"><span>REPORTED</span><strong>August 21, 2025</strong></div>
+              <button class="text-button" data-open-case="ruth">View case details <span>→</span></button>
+            </div>
+          </article>
+
+          <article class="case-card" data-name="Jonah Whitaker" data-number="NMPIC-25-0714" data-date="2025-07-14">
+            <div class="case-photo generic-photo photo-four"><span class="generic-avatar">J</span><span class="photo-label">FILE PHOTOGRAPH</span></div>
+            <div class="case-card-body">
+              <div class="card-meta"><span class="status-dot"></span> ACTIVE CASE <span class="case-number">NMPIC-25-0714</span></div>
+              <h3>Jonah Whitaker</h3>
+              <p class="case-description">Juvenile · Morrow Bay, North County</p>
+              <div class="card-details"><span>REPORTED</span><strong>July 14, 2025</strong></div>
+              <button class="text-button" data-open-case="jonah">View case details <span>→</span></button>
+            </div>
+          </article>
+        </div>
+        <p class="no-results" id="noResults" hidden>No cases match your search. Please check the spelling or case number.</p>
+        <div class="directory-footnote"><span class="info-circle">i</span> Information on this page is provided for public awareness. Details may change as cases are updated.</div>
+      </div>
+    </section>
+
+    <section class="updates-section" id="updates">
+      <div class="wrap updates-layout">
+        <div>
+          <div class="eyebrow dark">FROM THE DEPARTMENT</div>
+          <h2>Recent updates</h2>
+          <p class="section-intro">Public notices and changes to active missing-person cases.</p>
+        </div>
+        <div class="update-list">
+          <article class="update-item">
+            <time datetime="2025-12-06">DEC 06, 2025</time>
+            <div><strong>Missing juvenile reported — December Holiday</strong><p>The Hometown Police Department is requesting public assistance in locating a local juvenile. This case is also listed in the national directory.</p></div>
+            <span class="update-arrow">→</span>
+          </article>
+          <article class="update-item">
+            <time datetime="2025-11-02">NOV 02, 2025</time>
+            <div><strong>Public notice — Elena Marlowe</strong><p>A missing-person case from Alder Creek, West County, has been added to the national directory.</p></div>
+            <span class="update-arrow">→</span>
+          </article>
+          <article class="update-item">
+            <time datetime="2025-09-18">SEP 18, 2025</time>
+            <div><strong>Public notice — Martin Bell</strong><p>A missing-person case from Bellweather, South County, remains active.</p></div>
+            <span class="update-arrow">→</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" id="information">
+      <div class="wrap">
+        <div class="eyebrow dark">HOW YOU CAN HELP</div>
+        <h2>Information for the public</h2>
+        <div class="info-grid">
+          <article class="info-card"><div class="info-symbol">!</div><h3>Have information?</h3><p>If you believe you have information relevant to an active case, contact the law-enforcement agency listed on the individual case notice and reference its case number.</p><a href="#contact">Contact the department →</a></article>
+          <article class="info-card"><div class="info-symbol">?</div><h3>Someone is missing</h3><p>You do not need to wait 24 hours to report someone missing. If you are concerned for someone's safety, contact local law enforcement.</p><a href="#contact">Reporting information →</a></article>
+          <article class="info-card"><div class="info-symbol">▤</div><h3>Using this website</h3><p>Public case information is provided to assist with identification and awareness. Please do not harass families or share unverified claims.</p><a href="#contact">Questions and assistance →</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="wrap contact-layout">
+        <div>
+          <div class="eyebrow">CONTACT INFORMATION</div>
+          <h2>National Missing Persons Information Center</h2>
+          <p>National Public Case Database<br>Office of Public Safety, Capital District</p>
+        </div>
+        <div class="contact-details">
+          <div><span>NATIONAL INFORMATION LINE</span><strong>1-800-555-0140</strong></div>
+          <div><span>GENERAL INQUIRIES</span><strong>publicinfo@nmpic.example</strong></div>
+          <small>This is a fictional website for a creative project. Do not use these details to contact real authorities.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="footer-brand"><div class="seal small-seal">★<small>NM</small></div><div><strong>NATIONAL MISSING PERSONS INFORMATION CENTER</strong><span>Public Case Database</span></div></div>
+      <div class="footer-links"><a href="#home">Home</a><a href="#missing">Missing Persons</a><a href="#information">Public Information</a><a href="#contact">Contact</a></div>
+      <div class="copyright">© 2025 National Missing Persons Information Center · Fictional setting</div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="caseModal" hidden>
+    <section class="case-modal" role="dialog" aria-modal="true" aria-labelledby="modalName">
+      <button class="modal-close" id="modalClose" aria-label="Close case details">×</button>
+      <div class="modal-kicker">NATIONAL MISSING PERSONS INFORMATION CENTER · CASE RECORD</div>
+      <div class="modal-status"><span class="status-dot"></span> ACTIVE CASE <span id="modalCaseNo">HPD-25-1206</span></div>
+      <h2 id="modalName">December “Dess” Holiday</h2>
+      <div class="modal-content" id="modalContent"></div>
+      <div class="modal-contact"><strong>HAVE INFORMATION?</strong><p>Contact the investigating agency listed in this record and reference the case number above.</p></div>
+      <button class="button button-navy" id="modalDone">Close case details</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
